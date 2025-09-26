@@ -1,0 +1,17 @@
+[26-Mar-2025 00:33:45 UTC] PHP Deprecated:  urldecode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/badieservices/public_html/server.php on line 10
+[26-Mar-2025 00:33:58 UTC] PHP Deprecated:  urldecode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/badieservices/public_html/server.php on line 10
+[26-Mar-2025 00:34:06 UTC] PHP Deprecated:  urldecode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/badieservices/public_html/server.php on line 10
+[26-Mar-2025 00:34:14 UTC] PHP Deprecated:  urldecode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/badieservices/public_html/server.php on line 10
+[26-Mar-2025 00:34:20 UTC] PHP Deprecated:  urldecode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/badieservices/public_html/server.php on line 10
+[26-Mar-2025 00:34:23 UTC] PHP Deprecated:  urldecode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/badieservices/public_html/server.php on line 10
+[09-Apr-2025 14:20:01 UTC] PHP Warning:  require_once(/home/badieservices/public_html/public/index.php): Failed to open stream: No such file or directory in /home/badieservices/public_html/server.php on line 21
+[09-Apr-2025 14:20:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/badieservices/public_html/public/index.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/badieservices/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/badieservices/public_html/server.php on line 21
+[28-Jun-2025 10:27:51 UTC] PHP Deprecated:  urldecode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/badieservices/public_html/server.php on line 10
+[04-Jul-2025 17:41:19 UTC] PHP Deprecated:  urldecode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/badieservices/public_html/server.php on line 10
+[26-Aug-2025 17:24:44 UTC] PHP Deprecated:  urldecode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/badieservices/public_html/server.php on line 10
+[06-Sep-2025 06:37:00 UTC] PHP Fatal error:  Cannot declare class App\Http\Controllers\DashboardController, because the name is already in use in /home/badieservices/public_html/app/Http/Controllers/SalesController.php on line 18
+[08-Sep-2025 15:29:11 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\SalesController::searchSale() in /home/badieservices/public_html/app/Http/Controllers/SalesController.php on line 410
+[08-Sep-2025 15:29:39 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\SalesController::searchSale() in /home/badieservices/public_html/app/Http/Controllers/SalesController.php on line 410
